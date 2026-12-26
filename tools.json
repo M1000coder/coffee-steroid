@@ -1,0 +1,206 @@
+[
+  {
+    "name": "Brew ratio water",
+    "unit": "g water",
+    "fields": [
+      {
+        "label": "Coffee (g)",
+        "default": 20.0
+      },
+      {
+        "label": "Ratio 1:x",
+        "default": 16.0
+      }
+    ],
+    "expr": "a*b"
+  },
+  {
+    "name": "Coffee for water",
+    "unit": "g coffee",
+    "fields": [
+      {
+        "label": "Water (g)",
+        "default": 500.0
+      },
+      {
+        "label": "Ratio 1:x",
+        "default": 16.0
+      }
+    ],
+    "expr": "a/b"
+  },
+  {
+    "name": "Espresso yield",
+    "unit": "g out",
+    "fields": [
+      {
+        "label": "Dose (g)",
+        "default": 18.0
+      },
+      {
+        "label": "Yield ratio",
+        "default": 2.0
+      }
+    ],
+    "expr": "a*b"
+  },
+  {
+    "name": "Extraction yield",
+    "unit": "%",
+    "fields": [
+      {
+        "label": "TDS (%)",
+        "default": 1.35
+      },
+      {
+        "label": "Beverage (g)",
+        "default": 320.0
+      },
+      {
+        "label": "Dose (g)",
+        "default": 20.0
+      }
+    ],
+    "expr": "a*b/c"
+  },
+  {
+    "name": "Caffeine estimate",
+    "unit": "mg",
+    "fields": [
+      {
+        "label": "Coffee (g)",
+        "default": 20.0
+      },
+      {
+        "label": "mg per gram",
+        "default": 12.0
+      }
+    ],
+    "expr": "a*b"
+  },
+  {
+    "name": "Beans monthly",
+    "unit": "kg/month",
+    "fields": [
+      {
+        "label": "Cups/day",
+        "default": 2.0
+      },
+      {
+        "label": "Dose (g)",
+        "default": 18.0
+      },
+      {
+        "label": "Days",
+        "default": 30.0
+      }
+    ],
+    "expr": "a*b*c/1000"
+  },
+  {
+    "name": "Cost per cup",
+    "unit": "\u20ac/cup",
+    "fields": [
+      {
+        "label": "Bag (\u20ac/kg)",
+        "default": 28.0
+      },
+      {
+        "label": "Dose (g)",
+        "default": 18.0
+      },
+      {
+        "label": "Milk+extras (\u20ac)",
+        "default": 0.25
+      }
+    ],
+    "expr": "a/1000*b+c"
+  },
+  {
+    "name": "Caf\u00e9 savings yearly",
+    "unit": "\u20ac/year",
+    "fields": [
+      {
+        "label": "Caf\u00e9 price (\u20ac)",
+        "default": 3.8
+      },
+      {
+        "label": "Home cost (\u20ac)",
+        "default": 0.75
+      },
+      {
+        "label": "Cups/year",
+        "default": 500.0
+      }
+    ],
+    "expr": "(a-b)*c"
+  },
+  {
+    "name": "Grind retention waste",
+    "unit": "g/week",
+    "fields": [
+      {
+        "label": "Retention (g/shot)",
+        "default": 0.5
+      },
+      {
+        "label": "Shots/day",
+        "default": 2.0
+      },
+      {
+        "label": "Days",
+        "default": 7.0
+      }
+    ],
+    "expr": "a*b*c"
+  },
+  {
+    "name": "Cold brew concentrate",
+    "unit": "ml",
+    "fields": [
+      {
+        "label": "Coffee (g)",
+        "default": 100.0
+      },
+      {
+        "label": "Ratio 1:x",
+        "default": 8.0
+      }
+    ],
+    "expr": "a*b"
+  },
+  {
+    "name": "Water temperature drop",
+    "unit": "\u00b0C after pour",
+    "fields": [
+      {
+        "label": "Water (\u00b0C)",
+        "default": 94.0
+      },
+      {
+        "label": "Room (\u00b0C)",
+        "default": 21.0
+      },
+      {
+        "label": "Loss factor (%)",
+        "default": 3.0
+      }
+    ],
+    "expr": "a-(a-b)*c/100"
+  },
+  {
+    "name": "Decaf blend",
+    "unit": "g decaf",
+    "fields": [
+      {
+        "label": "Total (g)",
+        "default": 20.0
+      },
+      {
+        "label": "Decaf share (%)",
+        "default": 40.0
+      }
+    ],
+    "expr": "a*b/100"
+  }
+]
